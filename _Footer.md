@@ -1,1 +1,1 @@
-© Atsuo Technologies Co.Ltd. 2024 All rights reserved.
+© 2024 Atsuo Technologies, Co. Ltd. All rights reserved.
